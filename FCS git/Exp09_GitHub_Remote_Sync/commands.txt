@@ -1,0 +1,20 @@
+# Experiment 09 (Lab 20-21): Creating and Managing a GitHub Repository
+# Student: Om Sharma | Roll No: 2610990906 | Course: 26CSE0107
+
+git init
+echo '# GitHub Practical' > README.md
+git add README.md
+git commit -m 'Initial commit'
+git branch -M main
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git remote -v
+git push -u origin main
+
+# Synchronize later changes
+echo 'Remote repository synchronization' >> README.md
+git add README.md
+git commit -m 'Add synchronization note'
+git push
+
+# Retrieve changes from remote repository
+git pull origin main

@@ -1,0 +1,6 @@
+Virtual Machine Configuration Summary (Oracle VirtualBox Manager — Ubuntu 26.04)
+- General: Name: Ubuntu 26.04 | OS: Ubuntu (64-bit)
+- System: Base Memory: 4973 MB | Processors: 8 | Boot Order: Hard Disk, Optical, Floppy | Acceleration: Nested Paging, KVM Paravirtualization
+- Display: Video Memory: 16 MB | Graphics Controller: VMSVGA
+- Storage: SATA Port 0: Ubuntu 26.04.vdi (Normal, 30.00 GB)
+- Network: Adapter 1: Intel PRO/1000 MT Desktop (NAT)

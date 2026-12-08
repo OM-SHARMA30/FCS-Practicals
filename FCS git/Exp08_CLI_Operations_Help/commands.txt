@@ -1,0 +1,20 @@
+# Experiment 08 (Lab 17-19): Linux Command-Line File Management, Navigation & Help
+# Student: Om Sharma | Roll No: 2610990906 | Course: 26CSE0107
+
+cd ~/FCS_Practicals
+mkdir -p command_lab/docs
+cd command_lab
+pwd
+touch first.txt second.txt
+echo 'Operating System Lab' > first.txt
+cat first.txt
+cp first.txt docs/copy.txt
+mv second.txt renamed.txt
+ls -la
+cat docs/copy.txt
+grep 'System' first.txt
+find . -type f
+ls --help
+man grep
+ls -l | less
+cat first.txt | grep 'Lab'

@@ -1,0 +1,17 @@
+# Experiment 04 (Lab 7-8): Basic and User-Status Linux Commands
+# Student: Om Sharma | Roll No: 2610990906 | Course: 26CSE0107
+
+whoami
+id
+uname -a
+hostname
+date
+cal
+uptime
+free -h
+df -h
+su --help
+sudo --help
+man date
+history
+clear
