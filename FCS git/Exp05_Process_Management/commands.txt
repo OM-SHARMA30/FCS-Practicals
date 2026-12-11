@@ -1,6 +1,0 @@
-# Experiment 05 (Lab 9-10): Process Creation & Management using fork(), exec(), and wait()
-# Student: Om Sharma | Roll No: 2610990906 | Course: 26CSE0107
-
-cd ~/FCS_Practicals
-nano process_demo.c
-gcc process_demo.c -o process_demo && ./process_demo

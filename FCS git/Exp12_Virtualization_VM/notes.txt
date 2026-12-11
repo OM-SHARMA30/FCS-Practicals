@@ -1,8 +1,0 @@
-Experiment 12 (Lab 26-28): Virtualization and Virtual Machine Environment
-Student: Om Sharma | Roll No: 2610990906 | Course: 26CSE0107
-
-- Virtualization allows multiple isolated virtual computers to run concurrently on a single physical host machine.
-- A hypervisor creates, runs, and manages virtual machines:
-  * Type 1 (Bare-Metal) Hypervisor: Runs directly on physical hardware (e.g., VMware ESXi, Microsoft Hyper-V, KVM).
-  * Type 2 (Hosted) Hypervisor: Runs on top of a conventional host operating system (e.g., Oracle VirtualBox, VMware Workstation).
-- Each VM runs its own guest OS with isolated virtual CPU, memory, virtual disk storage (.vdi), and network adapter.
